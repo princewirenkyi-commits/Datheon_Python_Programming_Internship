@@ -3,3 +3,6 @@ venv/
 __pycache__/
 .DS_Store
 expenses.db
+
+organizer_log.txt
+task3_organizer/test_folder/
