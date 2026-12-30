@@ -185,18 +185,6 @@ streamlit run task8_dashboard/app.py
 python -m pytest task8_dashboard
 ```
 
-Live link: add your link here
-
-Screenshot: add your screenshot here
-
-## What I learned
-
-- Write your first point here
-- Write your second point here
-
-## What I would improve
-
-- Write one idea here
 
 ## Author
 
