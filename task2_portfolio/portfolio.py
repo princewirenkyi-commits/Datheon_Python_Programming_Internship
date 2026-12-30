@@ -127,5 +127,5 @@ def main():
     print_table(holdings, total)
     save_report(holdings, total)
 
-
 if __name__ == "__main__": 
+    main()
